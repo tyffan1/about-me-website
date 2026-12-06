@@ -42,7 +42,7 @@ export function HeroSection() {
 
           <div className="lg:col-span-5">
             <figure className="mx-auto w-full max-w-[400px] overflow-hidden rounded-lg border border-[#23262D] bg-[#121417] lg:ml-auto lg:mr-0">
-              <div className="relative aspect-[4/4] w-full bg-[#151821]">
+              <div className="relative aspect-[3/4] w-full bg-[#151821]">
                 {!imgError ? (
                   <img
                     src={PROFILE.photo}
@@ -57,10 +57,6 @@ export function HeroSection() {
                     <span className="font-mono text-xs">{PROFILE.name}</span>
                   </div>
                 )}
-                <div
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#121417] via-transparent to-[#121417]/20 opacity-80"
-                  aria-hidden="true"
-                />
               </div>
               <figcaption className="flex items-center justify-between gap-4 border-t border-[#23262D] px-5 py-3.5 text-xs text-[#A1A1AA]">
                 <span className="font-medium text-[#F4F4F5]">
