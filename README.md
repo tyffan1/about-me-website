@@ -1,43 +1,73 @@
 <div align="center">
 
 <h1>
-Мій персональний сайт-портфоліо у стилі терміналу.
+Персональний сайт-портфоліо у стилі системного інтерфейсу.
 </h1>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000">
-<img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff">
+<img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=000">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff">
+<img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=fff">
 
 </div>
 
+## Про проєкт
+
+Персональне портфоліо Семена (tyffan1): системні утиліти на Rust, локальні інструменти без телеметрії та сучасний fullstack-веб. Темний інтерфейс, виразна типографіка, міні-CLI та інтерактивна фільтрація стека.
+
 ## Технології
 
-- HTML, CSS, JS — без фреймворків та збірників
-- Google Fonts: Space Grotesk, Inter, JetBrains Mono
-- Анімація друку в терміналі на чистому JS
-- Адаптивна верстка, бургер-меню
-- `prefers-reduced-motion` — повага до системних налаштувань
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS 4
+- `lucide-react` для іконок
+- Node.js test runner + `tsx` для тестів бізнес-логіки
+- Google Fonts: Unbounded, Manrope, IBM Plex Mono
+- Адаптивна верстка та підтримка `prefers-reduced-motion`
 
 ## Локальний запуск
 
 ```bash
-# просто відкрий index.html у браузері
-# або через Live Server
-npx live-server
+npm install
+npm run dev
+```
+
+Сайт відкриється на `http://localhost:3000`.
+
+### Збірка та перевірки
+
+```bash
+npm run lint    # перевірка типів
+npm test        # тести логіки
+npm run build   # production-збірка в dist/
+npm run preview # перегляд збірки
 ```
 
 ## Структура
 
 ```
-index.html   — розмітка
-style.css    — всі стилі
-script.js    — логіка (термінали, скрол, меню)
-img/         — зображення
+index.html                    — HTML-обгортка
+src/
+  App.tsx                     — кореневий компонент і стан
+  components/                 — секції та UI-компоненти
+  data/portfolio.ts           — профіль, стек, проєкти, контакти
+  utils/portfolioLogic.ts     — фільтрація стека та логіка CLI
+  utils/portfolioLogic.test.ts — тести
+  index.css                   — Tailwind і глобальні стилі
+public/img/                   — зображення
+.github/workflows/deploy.yml  — деплой на GitHub Pages
 ```
 
 ## Фічі
 
-- Герой-термінал із друком команд `whoami`, `ls projects`, `uptime` та ін.
-- Контактний термінал із командами `/help`, `/mail`, `/github` тощо
-- Навбар ховається при скролі вниз, з'являється при скролі вгору
-- Прогрес-бар читання сторінки
-- Темна тема, мінімалістичний дизайн
+- Міні-CLI з командами `help`, `telegram`, `github`, `email`, `projects`, `clear` та переходами до секцій `about`, `stack`, `projects`
+- Фільтрація проєктів за технологіями при наведенні або виборі стека
+- Модальні вікна з деталями проєктів
+- Контактні канали з готовими посиланнями
+- Адаптивний навбар і підтримка `prefers-reduced-motion`
+- Автоматичний деплой на GitHub Pages через GitHub Actions
+
+## Деплой
+
+Кожен пуш у `main` запускає `.github/workflows/deploy.yml`: встановлення залежностей, перевірка типів, тести, збірка та публікація `dist/` на GitHub Pages.
+
+Сайт: [tyffan1.github.io/about-me-website](https://tyffan1.github.io/about-me-website/)

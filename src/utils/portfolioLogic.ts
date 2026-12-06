@@ -119,8 +119,8 @@ export function executeCliCommand(rawInput: string): CliResult {
         {
           id: nextId('link'),
           kind: 'link',
-          text: 'mailto:tyffan@example.com',
-          href: 'mailto:tyffan@example.com',
+          text: 'mailto:myworkmail2039@gmail.com',
+          href: 'mailto:myworkmail2039@gmail.com',
         },
       ],
     };
