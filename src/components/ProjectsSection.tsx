@@ -84,9 +84,9 @@ export function ProjectsSection({
       </span>
       <span
         className={
-          project.status === 'У продакшені' || project.status === 'Готово'
+          project.status === 'У продакшені'
             ? 'text-[#3DD68C]'
-            : project.status === 'У розробці'
+            : project.status === 'У розробці' || project.status === 'Демо'
               ? 'text-[#FBBF24]'
               : 'text-[#A1A1AA]'
         }

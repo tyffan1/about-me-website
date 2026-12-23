@@ -2,7 +2,7 @@ export interface ProjectItem {
   id: string;
   index: string;
   title: string;
-  status: 'У продакшені' | 'У розробці' | 'Готово' | 'Архів';
+  status: 'У продакшені' | 'У розробці' | 'Демо' | 'Архів';
   summary: string;
   architectureNote: string;
   image: string;
@@ -170,7 +170,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'devboard',
     index: '04',
     title: 'DevBoard',
-    status: 'Готово',
+    status: 'Демо',
     summary:
       'Платформа управління проєктами й задачами для команд: Kanban-дошки, календар дедлайнів, облік учасників, журнал активності та аналітика в інтерактивному дашборді.',
     architectureNote:
@@ -191,7 +191,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'studioflow',
     index: '05',
     title: 'StudioFlow',
-    status: 'Готово',
+    status: 'Демо',
     summary:
       'Система онлайн-запису та управління клієнтами для студій послуг: клієнтський сайт із бронюванням, розклад майстрів, каталог послуг і адмін-панель з аналітикою.',
     architectureNote:
