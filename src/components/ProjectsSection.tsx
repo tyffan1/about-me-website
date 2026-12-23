@@ -84,7 +84,7 @@ export function ProjectsSection({
       </span>
       <span
         className={
-          project.status === 'У продакшені'
+          project.status === 'У продакшені' || project.status === 'Готово'
             ? 'text-[#3DD68C]'
             : project.status === 'У розробці'
               ? 'text-[#FBBF24]'
@@ -108,7 +108,7 @@ export function ProjectsSection({
               Вибрані роботи
             </h2>
             <p className="mt-3 max-w-[56ch] text-sm leading-[1.65] text-[#A1A1AA]">
-              Системні інструменти, якими користуюсь щодня. Натисніть на проєкт, щоб відкрити архітектуру та приклад запуску.
+              Системні інструменти та вебзастосунки, які я проєктую. Натисніть на проєкт, щоб відкрити архітектуру та приклад запуску.
             </p>
           </div>
 

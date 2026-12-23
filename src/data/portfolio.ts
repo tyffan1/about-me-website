@@ -2,7 +2,7 @@ export interface ProjectItem {
   id: string;
   index: string;
   title: string;
-  status: 'У продакшені' | 'У розробці' | 'Архів';
+  status: 'У продакшені' | 'У розробці' | 'Готово' | 'Архів';
   summary: string;
   architectureNote: string;
   image: string;
@@ -44,7 +44,7 @@ export const PROFILE = {
   principles: [
     {index: '01', label: 'Фокус', value: 'Rust, системні утиліти, веб'},
     {index: '02', label: 'Зберігання', value: 'Local-first · SQLite · 0 телеметрії'},
-    {index: '03', label: 'Роботи', value: 'Lumen, Disk Map, Kore'},
+    {index: '03', label: 'Роботи', value: 'Lumen, Disk Map, Kore, DevBoard, StudioFlow'},
     {index: '04', label: 'Співпраця', value: 'Київ · Відкритий до проєктів'},
   ],
   aboutParagraphs: [
@@ -167,8 +167,50 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
   {
-    id: 'flowers-website',
+    id: 'devboard',
     index: '04',
+    title: 'DevBoard',
+    status: 'Готово',
+    summary:
+      'Платформа управління проєктами й задачами для команд: Kanban-дошки, календар дедлайнів, облік учасників, журнал активності та аналітика в інтерактивному дашборді.',
+    architectureNote:
+      'Інтерфейс на React 19 і TypeScript із локальним сховищем localStorage: сервісний шар аналітики, перемикання світлої й темної теми та експорт задач у CSV.',
+    image: 'img/devboard.avif',
+    imageAlt: 'Дашборд DevBoard з оглядом робочого простору, графіком продуктивності та дедлайнами',
+    repoUrl: 'https://github.com/tyffan1/devboard',
+    techIds: ['react', 'typescript', 'tailwind', 'node'],
+    techLabels: ['React', 'TypeScript', 'Tailwind', 'Node.js'],
+    cliCommand: 'npm run dev',
+    cliOutput: [
+      'VITE v8.3.0  ready in 412 ms',
+      '➜  Local:   http://localhost:3000/',
+      '➜  build:   dist/ (GitHub Pages)',
+    ],
+  },
+  {
+    id: 'studioflow',
+    index: '05',
+    title: 'StudioFlow',
+    status: 'Готово',
+    summary:
+      'Система онлайн-запису та управління клієнтами для студій послуг: клієнтський сайт із бронюванням, розклад майстрів, каталог послуг і адмін-панель з аналітикою.',
+    architectureNote:
+      'Клієнтська й адмінська частини на React 19 і TypeScript з локальним сховищем даних, перевіркою доступності слотів та експортом записів у CSV.',
+    image: 'img/studioflow.avif',
+    imageAlt: 'Головна сторінка StudioFlow із онлайн-записом до майстрів студії',
+    repoUrl: 'https://github.com/tyffan1/studioflow',
+    techIds: ['react', 'typescript', 'tailwind', 'node'],
+    techLabels: ['React', 'TypeScript', 'Tailwind', 'Node.js'],
+    cliCommand: 'npm run dev',
+    cliOutput: [
+      'VITE v8.3.0  ready in 398 ms',
+      '➜  Local:   http://localhost:3000/',
+      '➜  client:  /  ·  admin: /?mode=admin',
+    ],
+  },
+  {
+    id: 'flowers-website',
+    index: '06',
     title: 'Flowers Website',
     status: 'Архів',
     summary:

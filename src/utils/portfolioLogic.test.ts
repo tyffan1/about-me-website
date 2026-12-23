@@ -18,6 +18,9 @@ test('getMatchingProjectIds filters correctly by technology (case-insensitive)',
 
   const rustMatches = getMatchingProjectIds(PROJECTS, 'rust');
   assert.deepEqual([...rustMatches], ['lumen', 'disk-map', 'kore']);
+
+  const reactMatches = getMatchingProjectIds(PROJECTS, 'React');
+  assert.deepEqual([...reactMatches], ['devboard', 'studioflow']);
 });
 
 test('getTechProjectCounts counts occurrences across featured and archived projects', () => {
@@ -25,6 +28,9 @@ test('getTechProjectCounts counts occurrences across featured and archived proje
   assert.equal(counts.rust, 3);
   assert.equal(counts.sqlite, 2);
   assert.equal(counts.wgsl, 1);
+  assert.equal(counts.react, 2);
+  assert.equal(counts.typescript, 2);
+  assert.equal(counts.tailwind, 2);
   assert.equal(counts.docker, undefined);
 });
 
